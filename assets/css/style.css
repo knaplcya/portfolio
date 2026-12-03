@@ -153,7 +153,7 @@ p.todo, div.todo, li.todo { display: block; padding: 10px 14px; margin: 0 0 10px
     linear-gradient(90deg, rgba(255,255,255,.14) 1px, transparent 1px);
 }
 
-.hl { display: inline; background: var(--navy); color: #fff; padding: .25em .55em; line-height: 2.35;
+.hl { display: inline; background: linear-gradient(var(--navy), var(--navy)) no-repeat 0 0 / 100% 100%; color: #fff; padding: .25em .55em; line-height: 2.35;
   -webkit-box-decoration-break: clone; box-decoration-break: clone; font-weight: 500; }
 .hl-block p { margin: 0 0 18px; }
 
@@ -601,7 +601,7 @@ a.node-dot:active { transform: translateY(5px); box-shadow: 0 1px 0 var(--navy);
   font-size: clamp(36px, 6vw, 84px); line-height: 1; letter-spacing: -.04em; margin: 12px 0 28px; max-width: 16ch;
 }
 .work-hero .lead { max-width: 46em; margin-bottom: 0; }
-.work-hero .lead:not(.todo) { display: inline; background: #fff; color: var(--navy); padding: .25em .55em; line-height: 2.3;
+.work-hero .lead:not(.todo) { display: inline; background: linear-gradient(#fff, #fff) no-repeat 0 0 / 100% 100%; color: var(--navy); padding: .25em .55em; line-height: 2.3;
   -webkit-box-decoration-break: clone; box-decoration-break: clone; font-size: clamp(14.5px, 1.5vw, 17px); }
 .focus { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 26px; }
 .focus .focus-label { font: 700 11px var(--font-mono); letter-spacing: .16em; text-transform: uppercase; margin-right: 6px; }
@@ -723,7 +723,8 @@ a.node-dot:active { transform: translateY(5px); box-shadow: 0 1px 0 var(--navy);
 @keyframes rise { to { opacity: 1; transform: none; } }
 .js .is-ready .tagline .hl { animation: wipe-in .7s var(--ease-out) .45s both; }
 .js .is-ready .work-hero .lead:not(.todo) { animation: rise .7s var(--ease-out) .2s forwards, wipe-in .8s var(--ease-out) .3s both; }
-@keyframes wipe-in { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+/* 帯が行ごとに左から伸び、少し遅れて文字が出る（折り返しても全行に効く） */
+@keyframes wipe-in { from { background-size: 0% 100%; color: transparent; } 55% { color: transparent; } to { background-size: 100% 100%; } }
 .js .hud { opacity: 0; transform: translateY(30px); }
 .js .is-ready .hud { animation: rise .6s var(--ease-pop) .75s forwards; }
 .kv-copy h1 em { display: inline-block; }
