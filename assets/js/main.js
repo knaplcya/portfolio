@@ -531,7 +531,7 @@
       a.href = "https://www.youtube.com/watch?v=" + m[1];
       a.target = "_blank";
       a.rel = "noopener";
-      a.innerHTML = '<img src="https://img.youtube.com/vi/' + m[1] + '/hqdefault.jpg" alt=""><span>▶ YouTube</span>';
+      a.innerHTML = '<img src="https://img.youtube.com/vi/' + m[1] + '/hqdefault.jpg" alt=""><span>YouTube</span>';
       f.replaceWith(a);
     });
   }

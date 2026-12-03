@@ -256,8 +256,8 @@ figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; line-height
   font: 700 clamp(14px, 1.4vw, 18px)/1.3 var(--font-display); letter-spacing: -.01em; text-decoration: none; color: #fff;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
-.hud-title span { margin-left: 10px; color: var(--signal); display: inline-block; transition: transform .2s; }
-.hud-title:hover span { transform: translateX(4px); }
+.hud-title .go-mark { margin-left: 10px; font-size: .8em; transition: transform .2s; }
+.hud-title:hover .go-mark { transform: translateX(4px); }
 .hud-progress { height: 8px; border-radius: 99px; background: rgba(255,255,255,.14); overflow: hidden; }
 .hud-progress i { display: block; height: 100%; width: 0; background: var(--signal); border-radius: inherit; }
 .hud-progress i.is-running { animation: hud-fill var(--dur, 6s) linear forwards; }
@@ -305,10 +305,10 @@ figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; line-height
 .slot-meta dd { margin: 2px 0 0; font: 700 15px/1.4 var(--font-mono); }
 .slot-load {
   position: absolute; right: 18px; bottom: -14px; background: var(--ultra); color: #fff; border: 2px solid var(--navy);
-  font: 700 11px var(--font-mono); letter-spacing: .16em; padding: 4px 10px; border-radius: 3px;
-  opacity: 0; transform: translateY(4px); transition: opacity .15s, transform .15s;
+  font: 700 11px var(--font-mono); letter-spacing: .16em; padding: 4px 10px 4px 5px; border-radius: 3px;
+  display: inline-flex; align-items: center; gap: 7px; transition: transform .15s;
 }
-.save-slot:hover .slot-load, .save-slot:focus-visible .slot-load { opacity: 1; transform: none; }
+.save-slot:hover .slot-load, .save-slot:focus-visible .slot-load { transform: translateY(-2px); }
 
 /* ---------- personal: game window + card ---------- */
 .personal { padding: 72px 0 104px; }
@@ -375,7 +375,7 @@ figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; line-height
   background: var(--navy); color: #fff; font: 700 11px var(--font-mono); letter-spacing: .2em;
 }
 .profile-text::after {
-  content: "▼"; position: absolute; right: 20px; bottom: 12px; color: var(--signal); font-size: 14px;
+  content: "▼"; position: absolute; right: 20px; bottom: 12px; color: var(--navy); font-size: 14px;
   animation: next-bob .9s ease-in-out infinite;
 }
 @keyframes next-bob { 50% { transform: translateY(4px); opacity: .55; } }
@@ -391,7 +391,7 @@ figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; line-height
 .work-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .work-cards li { background: #fff; border-radius: 14px; padding: 22px; box-shadow: 0 0 0 2px var(--navy); }
 .work-cards li b { display: block; font-size: 16px; margin-bottom: 8px; }
-.work-cards li b::before { content: "▶ "; color: var(--signal); font-size: 12px; }
+.work-cards li b::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 9px; vertical-align: 2px; background: var(--signal); border-radius: 1px; }
 .work-cards li > span { font-size: 14px; color: var(--ink-2); line-height: 1.75; display: block; }
 .skill-groups { display: grid; gap: 26px; align-content: start; }
 .skill-groups h3 { margin-bottom: 12px; }
@@ -532,7 +532,7 @@ a.node-dot:active { transform: translateY(5px); box-shadow: 0 1px 0 var(--navy);
   text-decoration: none; font: 700 12px var(--font-mono); letter-spacing: .12em; text-transform: uppercase;
   padding: 6px 14px; border: 2px solid var(--navy); border-radius: 999px; background: var(--surface);
 }
-.footer-nav a:hover { background: var(--signal); }
+.footer-nav a:hover { background: var(--navy); color: #fff; }
 .credits .note { font-size: 12px; color: var(--muted); margin: 0 0 6px; }
 .credits .copy { font: 600 12px var(--font-mono); letter-spacing: .08em; margin: 0; }
 
@@ -545,7 +545,7 @@ a.node-dot:active { transform: translateY(5px); box-shadow: 0 1px 0 var(--navy);
   transition: opacity .25s, transform .12s, box-shadow .12s;
 }
 .backtop.is-visible { opacity: 1; transform: none; pointer-events: auto; }
-.backtop .key { font-size: 16px; line-height: 1; }
+.backtop .key { font-size: 0; }
 .backtop .label { font: 700 10.5px var(--font-mono); letter-spacing: .14em; }
 .backtop:hover { transform: translateY(-2px); box-shadow: 0 8px 0 var(--navy); }
 .backtop:active { transform: translateY(5px); box-shadow: 0 1px 0 var(--navy); }
@@ -594,7 +594,7 @@ a.node-dot:active { transform: translateY(5px); box-shadow: 0 1px 0 var(--navy);
   display: inline-block; font: 600 12px var(--font-mono); letter-spacing: .12em; text-decoration: none;
   background: var(--navy); color: var(--signal); padding: 6px 12px; border-radius: 4px;
 }
-.back:hover { background: var(--signal); color: var(--navy); }
+.back:hover { background: #fff; color: var(--navy); }
 .work-hero .role-line { color: var(--pink); margin-top: 32px; font: 600 12.5px var(--font-mono); letter-spacing: .14em; text-transform: uppercase; }
 .work-hero h1 {
   font-family: var(--font-display); font-weight: 800;
@@ -751,8 +751,8 @@ a.node-dot:active { transform: translateY(5px); box-shadow: 0 1px 0 var(--navy);
 
 /* --- hover / micro-interactions --- */
 .save-slot::before {
-  content: "▶"; position: absolute; left: -30px; top: 50%; transform: translateY(-50%);
-  color: var(--signal); font-size: 18px; opacity: 0; transition: opacity .15s, left .15s;
+  content: ""; position: absolute; left: -30px; top: 50%; transform: translateY(-50%); width: 16px; height: 18px;
+  background: var(--tri-r) center / contain no-repeat; opacity: 0; transition: opacity .15s, left .15s;
 }
 .save-slot:hover::before, .save-slot:focus-visible::before { opacity: 1; left: -26px; animation: cursor-blink .8s steps(2, start) infinite; }
 @keyframes cursor-blink { to { visibility: hidden; } }
@@ -985,4 +985,46 @@ html.is-loading { overflow: hidden; }
   .exp b { transition: none; }
   .loader { display: none !important; }
   .hud-progress { display: none; }
+}
+
+/* =========================================================
+   Link mark：押すとページ内外へ移動するもの（リンク）には、
+   紺のタイルにオレンジの三角を付ける。飾りには三角を使わない。
+   ========================================================= */
+:root {
+  --tri-r: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2.2 1 9 5 2.2 9z' fill='%23ff5a00'/%3E%3C/svg%3E");
+  --tri-l: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M7.8 1 1 5 7.8 9z' fill='%23ff5a00'/%3E%3C/svg%3E");
+  --tri-u: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M1 7.8 5 1 9 7.8z' fill='%23ff5a00'/%3E%3C/svg%3E");
+}
+.go-mark,
+.menu-overlay a::after, .btn::before, .slot-load::before, .contact-big::before, .prompts a::after,
+.footer-nav a::before, .back::before, .toc a::after, .pager a:first-child small::before, .pager a + a small::after,
+.yt-fallback span::before {
+  content: ""; display: inline-block; flex: none; width: 1.3em; height: 1.3em; border-radius: .28em; vertical-align: -.3em;
+  background: var(--tri-r) 62% 50% / 56% no-repeat, var(--navy);
+}
+/* 戻る方向は左向き */
+.back::before, .pager a:first-child small::before { background-image: var(--tri-l); background-position: 38% 50%; }
+
+.menu-overlay a::after { font-size: clamp(16px, 2.2vw, 28px); margin-left: auto; align-self: center; }
+.btn::before { font-size: 13px; margin-left: -8px; }
+.slot-load::before { font-size: 11px; }
+.contact-big::before { font-size: .62em; margin-right: .45em; vertical-align: .05em; }
+.prompts a::after { font-size: 12px; margin-left: -2px; }
+.footer-nav a { display: inline-flex; align-items: center; gap: 7px; padding-left: 6px; }
+.footer-nav a::before { font-size: 11px; }
+.back { display: inline-flex; align-items: center; gap: 8px; padding-left: 6px; }
+.back::before { font-size: 12px; box-shadow: 0 0 0 1.5px var(--signal); }
+.toc a { grid-template-columns: 28px 1fr auto; align-items: center; }
+.toc a::after { font-size: 10px; margin-left: 6px; }
+.pager small { display: flex; align-items: center; gap: 8px; }
+.pager a + a small { justify-content: flex-end; }
+.pager small::before, .pager small::after { font-size: 14px; }
+.pager a:first-child small::before, .pager a + a small::after { box-shadow: 0 0 0 1.5px rgba(255,255,255,.55); }
+.yt-fallback span { display: inline-flex; align-items: center; gap: 8px; padding-left: 8px; }
+.yt-fallback span::before { font-size: 14px; }
+.node-dot .go-mark { position: absolute; right: -10px; bottom: -10px; font-size: 14px; box-shadow: 0 0 0 2px var(--surface); }
+.backtop .key { display: block; width: 22px; height: 22px; margin: 0 auto; border-radius: 5px; background: var(--tri-u) 50% 40% / 56% no-repeat, var(--navy); }
+@media (max-width: 720px) {
+  .pager a + a small { justify-content: flex-start; }
 }
