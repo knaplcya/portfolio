@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ja" data-lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frogger and the Rumbling Ruins — Case Study | Suzuka Kobayashi</title>
+<meta name="description" content="Case study: additional stages and QA for an Apple Arcade title on an established KONAMI IP.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<!-- OGP：SNSやチャットにURLを貼ったときのカード -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Frogger and the Rumbling Ruins — Case Study | Suzuka Kobayashi">
+<meta property="og:description" content="Additional stages for updates and QA on an established IP.">
+<meta property="og:url" content="https://knaplcya.github.io/portfolio/works/frogger-and-the-rumbling-ruins.html">
+<meta property="og:image" content="https://knaplcya.github.io/portfolio/assets/img/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2e2bff">
+<script>(function(){var d=document.documentElement,p=new URLSearchParams(location.search).get("lang"),s=null;try{s=localStorage.getItem("lang")}catch(e){}var l=p||s||((navigator.language||"ja").slice(0,2)==="ja"?"ja":"en");if(l!=="ja"&&l!=="en")l="ja";d.dataset.lang=l;d.lang=l;d.classList.add("js")})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&family=Unbounded:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script src="../assets/js/main.js" defer></script>
+</head>
+<body id="top">
+
+<header class="topbar">
+  <div class="topbar-right">
+    <span class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ja">JA</button>
+      <button type="button" data-set-lang="en">EN</button>
+    </span>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<nav class="menu-overlay" id="menu" aria-label="Main">
+  <ol>
+    <li><a href="../index.html">Top</a></li>
+    <li><a href="../index.html#works">Works</a></li>
+    <li><a href="../index.html#personal">Personal</a></li>
+    <li><a href="../index.html#about">Profile</a></li>
+    <li><a href="../index.html#contact">Contact</a></li>
+  </ol>
+  <p class="menu-sub">GAME DESIGNER / DIRECTOR — GAME DESIGN · LEVEL DESIGN · DIRECTION</p>
+</nav>
+
+<main>
+  <section class="work-hero">
+    <div class="wrap">
+      <a class="back" href="../index.html#works">← Works</a>
+      <div class="role-line">Game Planner / Stage Design / QA</div>
+      <h1>Frogger and the Rumbling Ruins</h1>
+      <p class="lead" lang="ja">KONAMIの既存IPを使用した、Apple Arcade向けのパズルアドベンチャー。約20名の開発チームで、アップデート向け追加ステージの企画・制作とレベルデザイン、QAを担当しました。</p>
+      <p class="lead" lang="en">A puzzle adventure for Apple Arcade built on an established KONAMI IP. On a team of about twenty, I planned and built additional stages for updates, did level design, and worked on QA.</p>
+      <div class="focus">
+        <span class="focus-label">Focus</span>
+        <ul class="chips">
+          <li lang="ja">既存IPでの開発</li><li lang="ja">ステージデザイン</li><li lang="ja">品質管理</li>
+          <li lang="en">Existing IP</li><li lang="en">Stage Design</li><li lang="en">Quality Control</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="work-visual">
+    <div class="wrap">
+      <div class="media">
+        <span class="ph"><b>Key Visual</b><small>assets/img/works/frogger-and-the-rumbling-ruins/hero.jpg</small></span>
+        <img src="../assets/img/works/frogger-and-the-rumbling-ruins/hero.jpg" alt="Frogger and the Rumbling Ruins key visual" onerror="this.remove()">
+      </div>
+
+      <dl class="facts">
+        <div class="wide"><dt>Platform</dt><dd>Apple Arcade (iPhone / iPad / Mac / Apple TV)</dd></div>
+        <div><dt>Release</dt><dd><span lang="ja">2022.06（2025.05 サービス終了）</span><span lang="en">2022.06 (service ended 2025.05)</span></dd></div>
+        <div><dt>Period</dt><dd>2022.04 – 2023.10</dd></div>
+        <div><dt>Genre</dt><dd><span lang="ja">パズルアドベンチャー</span><span lang="en">Puzzle Adventure</span></dd></div>
+        <div><dt>Engine</dt><dd>Unity</dd></div>
+        <div><dt>Team</dt><dd><span lang="ja">約20名（うちプランナー4名）</span><span lang="en">~20 (4 planners)</span></dd></div>
+        <div class="wide"><dt>My Role</dt><dd>Game Planner / Stage Designer</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="blockhead is-small" data-tiles="CASE STUDY" aria-hidden="true"></div>
+
+  <div class="wrap work-layout">
+    <aside class="toc" aria-label="On this page">
+      <p>On this page</p>
+      <ol>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#role">My Role</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#achievement">Achievement</a></li>
+        <li><a href="#media">Media</a></li>
+      </ol>
+    </aside>
+
+    <div class="content">
+
+      <section class="block" id="overview">
+        <div class="block-label">Overview</div>
+        <h2 lang="ja">プロジェクト概要</h2>
+        <h2 lang="en">Project overview</h2>
+        <div lang="ja">
+          <p>KONAMIの既存IPを使用したApple Arcade向けタイトルの開発およびアップデート対応に参画しました。</p>
+          <p>約20名規模の開発チームにおいて、追加ステージの企画・制作、レベルデザイン、QAを中心に担当しました。</p>
+        </div>
+        <div lang="en">
+          <p>I joined the development and post-launch updates of an Apple Arcade title built on an established KONAMI IP.</p>
+          <p>On a team of about twenty, I focused on planning and building additional stages, level design, and QA.</p>
+        </div>
+      </section>
+
+      <section class="block" id="role">
+        <div class="block-label">My Role</div>
+        <h2 lang="ja">担当業務</h2>
+        <h2 lang="en">What I was responsible for</h2>
+        <ul class="role-list">
+          <li><b>Stage Design<small lang="ja">ステージデザイン・レベルデザイン</small><small lang="en">Stage &amp; level design</small></b>
+            <ul class="duty" lang="ja">
+              <li>アップデート向け追加ステージの企画・設計</li>
+              <li>ステージ構成、パズル、ギミック配置の検討</li>
+              <li>プレイヤーの移動導線、難易度の調整</li>
+              <li>Unityを使用したステージ制作およびゲームプレイの検証</li>
+              <li>プレイテストを通じたステージ構成、ゲームバランスの改善</li>
+            </ul>
+            <ul class="duty" lang="en">
+              <li>Planning and designing additional stages for updates</li>
+              <li>Stage structure, puzzles and gimmick placement</li>
+              <li>Player paths and difficulty tuning</li>
+              <li>Building stages and testing gameplay in Unity</li>
+              <li>Improving stage structure and balance through playtests</li>
+            </ul></li>
+          <li><b>QA<small lang="ja">QA・品質管理</small><small lang="en">QA &amp; quality</small></b>
+            <ul class="duty" lang="ja">
+              <li>ゲームプレイの検証、デバッグ</li>
+              <li>不具合の再現確認、報告</li>
+              <li>修正内容の確認および動作検証</li>
+              <li>仕様と実際のゲーム挙動の整合性確認</li>
+              <li>開発メンバーとの仕様調整、フィードバック共有</li>
+              <li>Apple Arcade向けタイトルの品質確認</li>
+            </ul>
+            <ul class="duty" lang="en">
+              <li>Gameplay testing and debugging</li>
+              <li>Reproducing and reporting bugs</li>
+              <li>Verifying fixes</li>
+              <li>Checking the game's behaviour against the spec</li>
+              <li>Aligning specs and sharing feedback with the team</li>
+              <li>Quality checks for an Apple Arcade title</li>
+            </ul></li>
+        </ul>
+      </section>
+
+      <section class="block" id="approach">
+        <div class="block-label">Approach</div>
+        <h2 lang="ja">注力した取り組み</h2>
+        <h2 lang="en">What I focused on</h2>
+        <div lang="ja">
+          <p>既存IPおよび既存のゲームシステムを踏まえ、その作品が持つ遊びの特徴を損なわず、新しい体験を提供できるステージ設計に取り組みました。</p>
+          <p>また、ステージデザインとQAの双方を担当することで、制作者としての視点だけでなく、プレイヤーが実際にどのようにゲームを理解し、操作するのかを意識した検証・改善を行いました。</p>
+        </div>
+        <div lang="en">
+          <p>Working within an established IP and existing game systems, I designed stages that offered something new without losing what made the game's play distinctive.</p>
+          <p>Doing both stage design and QA let me test and improve stages not only as their creator, but with an eye on how players actually understand and control the game.</p>
+        </div>
+      </section>
+
+      <section class="block" id="achievement">
+        <div class="block-label">Achievement</div>
+        <h2 lang="ja">実績</h2>
+        <h2 lang="en">Highlights</h2>
+        <ul class="result-list" lang="ja">
+          <li>約20名規模の開発チームにおける商業ゲーム開発</li>
+          <li>KONAMIの既存IPを使用したゲーム開発</li>
+          <li>Apple Arcade向けタイトルの開発およびアップデート対応</li>
+          <li>追加ステージの企画・制作、レベルデザイン</li>
+          <li>商業ゲーム開発におけるQA、品質管理、他職種との連携を経験</li>
+        </ul>
+        <ul class="result-list" lang="en">
+          <li>Commercial game development on a team of about twenty</li>
+          <li>Development on an established KONAMI IP</li>
+          <li>Development and updates for an Apple Arcade title</li>
+          <li>Planned, built and level-designed additional stages</li>
+          <li>Hands-on QA, quality control and cross-discipline work in commercial development</li>
+        </ul>
+      </section>
+
+      <section class="block" id="media" style="padding-top:52px">
+        <div class="block-label">Media</div>
+        <h2 lang="ja">映像・スクリーンショット</h2>
+        <h2 lang="en">Video &amp; screenshots</h2>
+        <div class="gallery">
+          <div class="media is-video wide"><iframe src="https://www.youtube-nocookie.com/embed/TpSXtHBk7uc" title="Frogger and the Rumbling Ruins — Official Trailer" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="media"><span class="ph"><b>Screenshot 01</b><small>shot-01.jpg</small></span><img src="../assets/img/works/frogger-and-the-rumbling-ruins/shot-01.jpg" alt="Frogger and the Rumbling Ruins screenshot 1" loading="lazy" onerror="this.remove()"></div>
+          <div class="media"><span class="ph"><b>Screenshot 02</b><small>shot-02.jpg</small></span><img src="../assets/img/works/frogger-and-the-rumbling-ruins/shot-02.jpg" alt="Frogger and the Rumbling Ruins screenshot 2" loading="lazy" onerror="this.remove()"></div>
+          <div class="media"><span class="ph"><b>Screenshot 03</b><small>shot-03.jpg</small></span><img src="../assets/img/works/frogger-and-the-rumbling-ruins/shot-03.jpg" alt="Frogger and the Rumbling Ruins screenshot 3" loading="lazy" onerror="this.remove()"></div>
+          <div class="media"><span class="ph"><b>Screenshot 04</b><small>shot-04.jpg</small></span><img src="../assets/img/works/frogger-and-the-rumbling-ruins/shot-04.jpg" alt="Frogger and the Rumbling Ruins screenshot 4" loading="lazy" onerror="this.remove()"></div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <div class="wrap">
+    <nav class="pager" aria-label="Other works">
+      <a href="yodelee-golf.html"><small>← Prev</small><b>Yodelee Golf</b></a>
+      <a href="../index.html#works"><small>Back →</small><b>All Works</b></a>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="blockhead is-small" data-tiles="THANKS FOR PLAYING" aria-hidden="true"></div>
+  <div class="wrap credits">
+    <dl>
+      <div><dt>Designed &amp; written by</dt><dd><span lang="ja">小林 鈴果</span><span lang="en">Suzuka Kobayashi</span></dd></div>
+      <div><dt>Role</dt><dd>Game Designer / Director</dd></div>
+      <div><dt>Focus</dt><dd>Game Design / Level Design / Direction</dd></div>
+    </dl>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="../index.html">Top</a><a href="../index.html#works">Works</a><a href="../index.html#personal">Personal</a><a href="../index.html#about">Profile</a><a href="../index.html#contact">Contact</a>
+    </nav>
+    <p class="note"><span lang="ja">掲載タイトルの名称・画像・商標は各権利者に帰属します。</span><span lang="en">All game titles, images and trademarks belong to their respective owners.</span></p>
+    <p class="copy">© 2026 Suzuka Kobayashi</p>
+  </div>
+</footer>
+
+<a class="backtop" href="#top" aria-label="Back to top"><span class="key" aria-hidden="true">▲</span><span class="label">TOP</span></a>
+
+</body>
+</html>
